@@ -29,43 +29,43 @@ class Cache
 		Namespaces = 'namespaces',
 		All = 'all';
 
-	#[\Deprecated('use Cache::Priority, Dependencies::$priority or clean(priority: ...)')]
+	#[\Deprecated('use Cache::Priority, Dependencies::$priority or clean(priority: ...)', since: '3.2.2')]
 	public const PRIORITY = self::Priority;
 
-	#[\Deprecated('use Cache::Expire or Dependencies::$expire')]
+	#[\Deprecated('use Cache::Expire or Dependencies::$expire', since: '3.2.2')]
 	public const EXPIRATION = self::Expire;
 
-	#[\Deprecated('use Cache::Expire or Dependencies::$expire')]
+	#[\Deprecated('use Cache::Expire or Dependencies::$expire', since: '3.2.2')]
 	public const EXPIRE = self::Expire;
 
-	#[\Deprecated('use Cache::Sliding or Dependencies::$sliding')]
+	#[\Deprecated('use Cache::Sliding or Dependencies::$sliding', since: '3.2.2')]
 	public const SLIDING = self::Sliding;
 
-	#[\Deprecated('use Cache::Tags, Dependencies::$tags or clean(tags: ...)')]
+	#[\Deprecated('use Cache::Tags, Dependencies::$tags or clean(tags: ...)', since: '3.2.2')]
 	public const TAGS = self::Tags;
 
-	#[\Deprecated('use Cache::Files or Dependencies::$files')]
+	#[\Deprecated('use Cache::Files or Dependencies::$files', since: '3.2.2')]
 	public const FILES = self::Files;
 
-	#[\Deprecated('use Cache::Items or Dependencies::$items')]
+	#[\Deprecated('use Cache::Items or Dependencies::$items', since: '3.2.2')]
 	public const ITEMS = self::Items;
 
-	#[\Deprecated('use Cache::Constants or Dependencies::$constants')]
+	#[\Deprecated('use Cache::Constants or Dependencies::$constants', since: '3.2.2')]
 	public const CONSTS = self::Constants;
 
-	#[\Deprecated('use Cache::Callbacks or Dependencies::$callbacks')]
+	#[\Deprecated('use Cache::Callbacks or Dependencies::$callbacks', since: '3.2.2')]
 	public const CALLBACKS = self::Callbacks;
 
-	#[\Deprecated('use Cache::Namespaces or clean(namespaces: ...)')]
+	#[\Deprecated('use Cache::Namespaces or clean(namespaces: ...)', since: '3.2.2')]
 	public const NAMESPACES = self::Namespaces;
 
-	#[\Deprecated('use Cache::All or clean(all: true)')]
+	#[\Deprecated('use Cache::All or clean(all: true)', since: '3.2.2')]
 	public const ALL = self::All;
 
 	/** @internal */
 	public const NamespaceSeparator = "\x00";
 
-	#[\Deprecated('use Cache::NamespaceSeparator')]
+	#[\Deprecated('use Cache::NamespaceSeparator', since: '3.4.3')]
 	public const NAMESPACE_SEPARATOR = self::NamespaceSeparator;
 
 	/** keys of the conditions of clean(), which are also the names of its parameters */
@@ -457,7 +457,7 @@ class Cache
 	}
 
 
-	#[\Deprecated('use capture()')]
+	#[\Deprecated('use capture()', since: '3.1')]
 	public function start(mixed $key): ?OutputHelper
 	{
 		return $this->capture($key);
