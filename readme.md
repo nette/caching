@@ -36,6 +36,12 @@ composer require nette/caching
 It requires PHP version 8.4 and supports PHP up to 8.6.
 
 
+Supported Versions
+------------------
+
+Version **4.0** is supported, version **3.4** receives security fixes only. Versions 3.3 and older have reached their end of support and receive no further fixes.
+
+
 Basic Usage
 ===========
 
