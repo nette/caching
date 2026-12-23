@@ -6,7 +6,7 @@
 		try {
 			echo '
 <h1>';
-			echo LR\%a%(($this->filters->upper)($title)) /* %a% */;
+			echo %a%($this->filters->upper)($title)%a% /* %a% */;
 			echo '</h1>
 
 ';
