@@ -1,6 +1,9 @@
 Nette Caching
 =============
 
+> [!WARNING]
+> Version 2.4 has reached its end of support. Please upgrade to the [latest version](https://github.com/nette/caching).
+
 Cache accelerates your application by storing data - once hardly retrieved - for future use.
 
 Nette offers a very intuitive API for cache manipulation. After all, you wouldn't expect anything else, right? ;-)
