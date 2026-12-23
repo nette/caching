@@ -2,7 +2,7 @@
 		if ($this->global->cache->createCache('%a%')) /* %a% */
 		try {
 			echo '	';
-			echo LR\%a%(($this->filters->lower)($title)) /* %a% */;
+			echo %a%($this->filters->lower)($title)%a% /* %a% */;
 			echo "\n";
 
 			$this->global->cache->end() /* %a% */;
