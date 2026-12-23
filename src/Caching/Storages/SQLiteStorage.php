@@ -28,12 +28,7 @@ class SQLiteStorage implements Nette\Caching\Storage, Nette\Caching\BulkReader
 
 	public function __construct(string $path)
 	{
-		if ($path !== ':memory:' && !is_file($path)) {
-			touch($path); // ensures ordinary file permissions
-		}
-
-		$this->pdo = new \PDO('sqlite:' . $path);
-		$this->pdo->exec('
+		$this->pdo = Nette\Caching\Helpers::connectSQLite($path, '
 			PRAGMA foreign_keys = ON;
 			PRAGMA journal_mode = WAL;
 			CREATE TABLE IF NOT EXISTS cache (
