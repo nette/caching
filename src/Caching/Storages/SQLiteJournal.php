@@ -31,12 +31,7 @@ class SQLiteJournal implements Journal
 
 	private function open(): void
 	{
-		if ($this->path !== ':memory:' && !is_file($this->path)) {
-			touch($this->path); // ensures ordinary file permissions
-		}
-
-		$this->pdo = new \PDO('sqlite:' . $this->path);
-		$this->pdo->exec('
+		$this->pdo = Nette\Caching\Helpers::connectSQLite($this->path, '
 			PRAGMA foreign_keys = OFF;
 			PRAGMA journal_mode = WAL;
 			CREATE TABLE IF NOT EXISTS tags (
