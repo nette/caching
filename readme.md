@@ -1,6 +1,9 @@
 Nette Caching
 =============
 
+> [!WARNING]
+> Version 2.5 has reached its end of support. Please upgrade to the [latest version](https://github.com/nette/caching).
+
 [![Downloads this Month](https://img.shields.io/packagist/dm/nette/caching.svg)](https://packagist.org/packages/nette/caching)
 [![Build Status](https://travis-ci.org/nette/caching.svg?branch=master)](https://travis-ci.org/nette/caching)
 [![Coverage Status](https://coveralls.io/repos/github/nette/caching/badge.svg?branch=master)](https://coveralls.io/github/nette/caching?branch=master)
